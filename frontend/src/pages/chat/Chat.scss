@@ -1,0 +1,44 @@
+.chat-main {
+  background: #ffffff;
+  .welcome-title {
+    letter-spacing: 0.5px;
+    font-size: clamp(30px, 2vw, 38px);
+  }
+  .message-bubble {
+    max-width: 65%;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.6;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.08);
+  }
+
+  .ai-message {
+    background: #f8fafc;
+    color: #1e293b;
+    border: 1px solid #e2e8f0;
+    border-top-left-radius: 6px;
+  }
+  .user-message {
+    background: #3b82f6;
+    color: #fff;
+    border-top-right-radius: 6px;
+  }
+
+  .input-shell {
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  }
+
+  .upload-btn {
+    @apply rounded-full border-0 text-sm font-medium text-white;
+    background: #6fe0cd;
+    &:hover {
+      background: #58d3bf !important;
+      color: #fff !important;
+    }
+  }
+
+  .send-btn {
+    @apply rounded-full px-4;
+  }
+}

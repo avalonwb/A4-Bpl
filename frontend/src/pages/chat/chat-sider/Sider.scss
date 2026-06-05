@@ -1,0 +1,20 @@
+.app-sider {
+  @apply flex h-full flex-col overflow-y-auto border-r border-slate-200;
+  background: #f3f6f8;
+
+  .new-chat-btn {
+    @apply h-9 border-0 text-sm font-medium;
+    background: linear-gradient(90deg, #37d6be 0%, #28beaa 100%);
+    &:hover {
+      background: linear-gradient(90deg, #30c9b2 0%, #22b19e 100%) !important;
+    }
+  }
+
+  .history-item {
+    color: #334155;
+    cursor: pointer;
+    &:hover {
+      background: #e7edf4;
+    }
+  }
+}  

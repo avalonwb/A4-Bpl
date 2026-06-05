@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1f2937;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #f5f7fa;
+}
+
+/* 4. 确保根节点占满全屏 */
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
